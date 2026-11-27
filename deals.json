@@ -1,41 +1,77 @@
 {
-  "updated": "2026-11-27 10:41 AM PT",
-  "deals": [
-    {
-      "title": "Makita corded reciprocating saw",
-      "source": "Craigslist",
-      "location": "Modesto, CA",
-      "category": "Tools",
-      "ask": 20,
-      "value": 50,
-      "pct": 40,
-      "notes": "Seller: 'in good condition\u2026 Works great.' No case; one blade included. Value is an estimate from eBay comps for comparable Makita corded reciprocating saws.",
-      "url": "https://www.craigslist.org/view/d/modesto-makita-corded-reciprocating-saw/acjBJENpoPaqEiSBujMRHR",
-      "found": "2026-11-27"
-    },
-    {
-      "title": "Paslode cordless framing nailer",
-      "source": "Facebook Marketplace",
-      "location": "Modesto, CA",
-      "category": "Tools",
-      "ask": 60,
-      "value": 150,
-      "pct": 40,
-      "notes": "Older model; seller: 'works just fine\u2026 works great' after fitting new fuel valves. Includes box of nails, two batteries, charger, and four gas adapters. Value is an estimate: used Paslode cordless framing nailer kits on eBay typically $120\u2013$300; older Impulse models ~$120\u2013$180.",
-      "url": "https://www.facebook.com/marketplace/item/1168602029189737",
-      "found": "2026-11-27"
-    },
-    {
-      "title": "SEESE Handheld Portable Stick Welder 110V kit",
-      "source": "Facebook Marketplace",
-      "location": "Tracy, CA",
-      "category": "Tools",
-      "ask": 30,
-      "value": 66,
-      "pct": 45,
-      "notes": "New \u2014 box opened only for photos, never used. Kit: welder, hard case, mask, ground clamp, rods, wire brush, manual. Value is an estimate: Amazon retail $65.87 shown in the listing's own screenshot.",
-      "url": "https://www.facebook.com/marketplace/item/1727172658999291",
-      "found": "2026-11-27"
-    }
-  ]
+ "updated": "November 27, 2026, 12:14 PM PT",
+ "deals": [
+  {
+   "title": "Makita corded reciprocating saw",
+   "source": "Craigslist",
+   "location": "Modesto, CA",
+   "category": "Tools",
+   "ask": 20,
+   "value": 50,
+   "pct": 40,
+   "notes": "Seller: 'in good condition\u2026 Works great.' No case; one blade included. Value is an estimate from eBay comps for comparable Makita corded reciprocating saws.",
+   "url": "https://www.craigslist.org/view/d/modesto-makita-corded-reciprocating-saw/acjBJENpoPaqEiSBujMRHR",
+   "found": "2026-11-27"
+  },
+  {
+   "title": "Paslode cordless framing nailer",
+   "source": "Facebook Marketplace",
+   "location": "Modesto, CA",
+   "category": "Tools",
+   "ask": 60,
+   "value": 150,
+   "pct": 40,
+   "notes": "Older model; seller: 'works just fine\u2026 works great' after fitting new fuel valves. Includes box of nails, two batteries, charger, and four gas adapters. Value is an estimate: used Paslode cordless framing nailer kits on eBay typically $120\u2013$300; older Impulse models ~$120\u2013$180.",
+   "url": "https://www.facebook.com/marketplace/item/1168602029189737",
+   "found": "2026-11-27"
+  },
+  {
+   "title": "SEESE Handheld Portable Stick Welder 110V kit",
+   "source": "Facebook Marketplace",
+   "location": "Tracy, CA",
+   "category": "Tools",
+   "ask": 30,
+   "value": 66,
+   "pct": 45,
+   "notes": "New \u2014 box opened only for photos, never used. Kit: welder, hard case, mask, ground clamp, rods, wire brush, manual. Value is an estimate: Amazon retail $65.87 shown in the listing's own screenshot.",
+   "url": "https://www.facebook.com/marketplace/item/1727172658999291",
+   "found": "2026-11-27"
+  },
+  {
+   "title": "Apple Thunderbolt Display 27-inch (A1407)",
+   "source": "Facebook Marketplace",
+   "location": "Tracy, CA",
+   "category": "Computers",
+   "ask": 50,
+   "value": 150,
+   "pct": 33,
+   "notes": "Seller: 'Great condition, no dead pixels.' Thunderbolt + MagSafe connectors. Value is an estimate: eBay A1407 listings run $255\u2013$297 asking; used units typically sell ~$130\u2013$200 \u2014 conservative $150 used.",
+   "url": "https://www.facebook.com/marketplace/item/1455488216795905",
+   "found": "2026-11-27"
+  },
+  {
+   "title": "Vance & Hines exhaust for Harley Softail (2012\u20132017 Slim)",
+   "source": "Facebook Marketplace",
+   "location": "Turlock, CA",
+   "category": "Powersports / Harley",
+   "ask": 120,
+   "value": 250,
+   "pct": 48,
+   "notes": "$120 OBO. Off a 2017 Softail Slim (Twin Cam), all hardware included; seller swapped to a different exhaust. Value is an estimate: cheapest used V&H Softail system comp on eBay is $250 (Big Shots), others $425\u2013$640; exact model not specified.",
+   "url": "https://www.facebook.com/marketplace/item/2042590576418417",
+   "found": "2026-11-27"
+  },
+  {
+   "title": "Dell 24-inch monitor (USB hub model)",
+   "source": "Facebook Marketplace",
+   "location": "San Jose, CA",
+   "category": "Computers",
+   "ask": 20,
+   "value": 40,
+   "pct": 50,
+   "notes": "Seller: 'working very well.' VGA + data connection, USB ports on the side; no HDMI. Model not specified. Value is an estimate: Dell 24-inch USB-hub monitors sell ~$40\u2013$70 used on eBay \u2014 conservative $40 floor.",
+   "url": "https://www.facebook.com/marketplace/item/2009149220044076",
+   "found": "2026-11-27"
+  }
+ ]
 }
