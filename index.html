@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Hunt — Junk Treasure Exchange Deal Watch</title>
+<meta name="description" content="Working items listed at half their market value or less, found daily across Facebook Marketplace, Craigslist, and eBay within 100 miles of Modesto, CA.">
+<style>
+  :root{
+    --bg:#0d0f0c; --panel:#151812; --panel2:#1b1f18; --line:#2a2f24;
+    --text:#e9e6da; --muted:#9a978a; --gold:#d9a441; --gold2:#f0c268;
+    --green:#7bc47f; --red:#e07a5f;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{background:var(--bg); color:var(--text); font-family:Georgia,'Times New Roman',serif; min-height:100vh;}
+  a{color:var(--gold2);}
+  header{border-bottom:2px solid var(--gold); background:linear-gradient(180deg,#171a13,#0d0f0c); padding:28px 20px 20px; text-align:center;}
+  header .brand{font-size:.8rem; letter-spacing:.35em; text-transform:uppercase; color:var(--muted);}
+  header h1{font-size:2.6rem; letter-spacing:.12em; color:var(--gold); margin:6px 0 4px; text-transform:uppercase;}
+  header .tag{font-style:italic; color:var(--muted); font-size:1rem;}
+  .wrap{max-width:1100px; margin:0 auto; padding:20px 16px 60px;}
+  .stats{display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin:18px 0 8px;}
+  .stat{background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:12px 20px; text-align:center; min-width:150px;}
+  .stat .n{font-size:1.7rem; color:var(--gold2); font-weight:bold;}
+  .stat .l{font-size:.72rem; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); margin-top:2px;}
+  .updated{text-align:center; color:var(--muted); font-size:.85rem; font-style:italic; margin-bottom:18px;}
+  .controls{display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-bottom:20px;}
+  .controls select,.controls input{background:var(--panel2); color:var(--text); border:1px solid var(--line); border-radius:8px; padding:9px 12px; font-family:inherit; font-size:.95rem;}
+  .controls input{min-width:200px;}
+  .grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:16px;}
+  .card{background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:18px; display:flex; flex-direction:column; gap:8px;}
+  .card:hover{border-color:var(--gold);}
+  .card .top{display:flex; justify-content:space-between; align-items:flex-start; gap:10px;}
+  .card h2{font-size:1.15rem; line-height:1.3; font-weight:bold;}
+  .pct{background:var(--gold); color:#141414; font-weight:bold; border-radius:8px; padding:5px 10px; font-size:1.05rem; white-space:nowrap;}
+  .pct small{display:block; font-size:.58rem; letter-spacing:.08em; text-transform:uppercase; text-align:center;}
+  .meta{color:var(--muted); font-size:.88rem;}
+  .prices{display:flex; gap:18px; font-size:1rem; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:9px 0;}
+  .prices b{color:var(--gold2);}
+  .prices .save{color:var(--green);}
+  .notes{font-size:.9rem; color:var(--text); font-style:italic;}
+  .card .foot{margin-top:auto; display:flex; justify-content:space-between; align-items:center;}
+  .btn{background:var(--gold); color:#141414; text-decoration:none; font-weight:bold; padding:8px 16px; border-radius:8px; font-size:.92rem;}
+  .btn:hover{background:var(--gold2);}
+  .date{color:var(--muted); font-size:.8rem;}
+  .empty{text-align:center; padding:60px 20px; color:var(--muted);}
+  .empty .big{font-size:1.4rem; color:var(--text); margin-bottom:8px;}
+  footer{border-top:1px solid var(--line); color:var(--muted); font-size:.85rem; text-align:center; padding:22px 16px; line-height:1.6;}
+  @media (max-width:520px){ header h1{font-size:1.9rem;} }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Junk Treasure Exchange</div>
+  <h1>The Hunt</h1>
+  <div class="tag">Working items at half their value or less — found daily, so you don't have to dig.</div>
+</header>
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><div class="n" id="stat-count">–</div><div class="l">Deals on the board</div></div>
+    <div class="stat"><div class="n" id="stat-best">–</div><div class="l">Best % of value</div></div>
+    <div class="stat"><div class="n" id="stat-margin">–</div><div class="l">Total room to value</div></div>
+  </div>
+  <div class="updated" id="updated"></div>
+  <div class="controls">
+    <input type="search" id="q" placeholder="Search deals…">
+    <select id="cat"><option value="">All categories</option></select>
+    <select id="src"><option value="">All sources</option></select>
+    <select id="sort">
+      <option value="pct">Lowest % of value</option>
+      <option value="margin">Biggest $ room</option>
+      <option value="new">Newest first</option>
+      <option value="ask">Lowest asking price</option>
+    </select>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" style="display:none">
+    <div class="big">The board is clear — for now.</div>
+    <div>The watch scans every morning. When a working item shows up at 50% of its value or less within 100 miles of Modesto, it lands here.</div>
+  </div>
+</div>
+<footer>
+  How it works: every day the watch scans Facebook Marketplace, Craigslist, and eBay within ~100 miles of Modesto, CA.
+  An item makes the board only if it is described as working (no parts-only, broken, or untested listings) and its asking price is at or below 50% of market value,
+  with value taken from eBay sold prices for the same item. Prices exclude shipping or fees not stated in the listing. Listings belong to their sellers; check the original listing for current availability.
+</footer>
+<script>
+let DEALS = [];
+const $ = id => document.getElementById(id);
+const money = n => '$' + Number(n).toLocaleString('en-US');
+
+function render(){
+  const q = $('q').value.trim().toLowerCase();
+  const cat = $('cat').value, src = $('src').value, sort = $('sort').value;
+  let list = DEALS.filter(d =>
+    (!q || (d.title + ' ' + (d.location||'')).toLowerCase().includes(q)) &&
+    (!cat || d.category === cat) &&
+    (!src || d.source === src));
+  list.sort((a,b) =>
+    sort === 'pct' ? a.pct - b.pct :
+    sort === 'margin' ? (b.value - b.ask) - (a.value - a.ask) :
+    sort === 'ask' ? a.ask - b.ask :
+    (b.found || '').localeCompare(a.found || ''));
+  $('grid').innerHTML = list.map(d => `
+    <div class="card">
+      <div class="top"><h2>${d.title}</h2><div class="pct">${d.pct}%<small>of value</small></div></div>
+      <div class="meta">${d.source}${d.location ? ' · ' + d.location : ''}${d.category ? ' · ' + d.category : ''}</div>
+      <div class="prices"><span>Asking <b>${money(d.ask)}</b></span><span>Value <b>${money(d.value)}</b></span><span class="save">Room <b>${money(d.value - d.ask)}</b></span></div>
+      ${d.notes ? `<div class="notes">${d.notes}</div>` : ''}
+      <div class="foot"><a class="btn" href="${d.url}" target="_blank" rel="noopener">See listing</a><span class="date">${d.found || ''}</span></div>
+    </div>`).join('');
+  $('empty').style.display = list.length ? 'none' : 'block';
+}
+
+fetch('deals.json', {cache:'no-store'})
+  .then(r => r.json())
+  .then(data => {
+    DEALS = (data.deals || []).map(d => ({...d, pct: d.pct ?? Math.round(100 * d.ask / d.value)}));
+    $('stat-count').textContent = DEALS.length;
+    $('stat-best').textContent = DEALS.length ? Math.min(...DEALS.map(d => d.pct)) + '%' : '–';
+    $('stat-margin').textContent = DEALS.length ? money(DEALS.reduce((s,d) => s + (d.value - d.ask), 0)) : '–';
+    $('updated').textContent = data.updated ? 'Last scan: ' + data.updated : '';
+    [...new Set(DEALS.map(d => d.category).filter(Boolean))].sort().forEach(c => {
+      const o = document.createElement('option'); o.value = c; o.textContent = c; $('cat').appendChild(o);
+    });
+    [...new Set(DEALS.map(d => d.source).filter(Boolean))].sort().forEach(s => {
+      const o = document.createElement('option'); o.value = s; o.textContent = s; $('src').appendChild(o);
+    });
+    render();
+  })
+  .catch(() => { $('empty').style.display = 'block'; });
+
+['q','cat','src','sort'].forEach(id => $(id).addEventListener('input', render));
+</script>
+</body>
+</html>
