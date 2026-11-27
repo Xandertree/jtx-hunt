@@ -1,5 +1,5 @@
 {
- "updated": "November 27, 2026, 12:14 PM PT",
+ "updated": "2026-11-27 12:26 PM PT",
  "deals": [
   {
    "title": "Makita corded reciprocating saw",
@@ -71,6 +71,18 @@
    "pct": 50,
    "notes": "Seller: 'working very well.' VGA + data connection, USB ports on the side; no HDMI. Model not specified. Value is an estimate: Dell 24-inch USB-hub monitors sell ~$40\u2013$70 used on eBay \u2014 conservative $40 floor.",
    "url": "https://www.facebook.com/marketplace/item/2009149220044076",
+   "found": "2026-11-27"
+  },
+  {
+   "title": "Dell 22-inch monitor",
+   "source": "Facebook Marketplace",
+   "location": "Milpitas, CA",
+   "category": "Computers",
+   "ask": 15,
+   "value": 40,
+   "pct": 38,
+   "notes": "Seller: 'Crystal clear display.' Model not specified. Value is an estimate: Dell 22-inch monitors (e.g. P2219H) list/sell ~$50 on eBay; conservative $40 floor for an unspecified model.",
+   "url": "https://www.facebook.com/marketplace/item/40304528695861590",
    "found": "2026-11-27"
   }
  ]
