@@ -1,1 +1,41 @@
-{"deals":[],"updated":""}
+{
+  "updated": "2026-11-27 10:41 AM PT",
+  "deals": [
+    {
+      "title": "Makita corded reciprocating saw",
+      "source": "Craigslist",
+      "location": "Modesto, CA",
+      "category": "Tools",
+      "ask": 20,
+      "value": 50,
+      "pct": 40,
+      "notes": "Seller: 'in good condition\u2026 Works great.' No case; one blade included. Value is an estimate from eBay comps for comparable Makita corded reciprocating saws.",
+      "url": "https://www.craigslist.org/view/d/modesto-makita-corded-reciprocating-saw/acjBJENpoPaqEiSBujMRHR",
+      "found": "2026-11-27"
+    },
+    {
+      "title": "Paslode cordless framing nailer",
+      "source": "Facebook Marketplace",
+      "location": "Modesto, CA",
+      "category": "Tools",
+      "ask": 60,
+      "value": 150,
+      "pct": 40,
+      "notes": "Older model; seller: 'works just fine\u2026 works great' after fitting new fuel valves. Includes box of nails, two batteries, charger, and four gas adapters. Value is an estimate: used Paslode cordless framing nailer kits on eBay typically $120\u2013$300; older Impulse models ~$120\u2013$180.",
+      "url": "https://www.facebook.com/marketplace/item/1168602029189737",
+      "found": "2026-11-27"
+    },
+    {
+      "title": "SEESE Handheld Portable Stick Welder 110V kit",
+      "source": "Facebook Marketplace",
+      "location": "Tracy, CA",
+      "category": "Tools",
+      "ask": 30,
+      "value": 66,
+      "pct": 45,
+      "notes": "New \u2014 box opened only for photos, never used. Kit: welder, hard case, mask, ground clamp, rods, wire brush, manual. Value is an estimate: Amazon retail $65.87 shown in the listing's own screenshot.",
+      "url": "https://www.facebook.com/marketplace/item/1727172658999291",
+      "found": "2026-11-27"
+    }
+  ]
+}
