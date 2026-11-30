@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 10:43 AM PT",
+ "updated": "2026-11-30 10:44 AM PT",
  "deals": [
   {
    "title": "Makita corded reciprocating saw",
@@ -108,6 +108,42 @@
    "notes": "Seller: 'Works perfect' \u2014 one of four VESA mounts stripped and NO STAND included. Value is an estimate: used 24-inch 1080p 144Hz monitors sell ~$60-$120 on eBay (AOC C24G2 refurb comp $55); conservative $60 floor given the missing stand.",
    "url": "https://www.facebook.com/marketplace/item/1089889394066024",
    "found": "2026-11-28"
+  },
+  {
+   "title": "Fender Mustang Micro Headphone Guitar Amp",
+   "source": "Facebook Marketplace",
+   "location": "Los Gatos, CA",
+   "category": "Music",
+   "ask": 40,
+   "value": 80,
+   "pct": 50,
+   "notes": "Used - Like New; seller: 'in like-new condition and works perfectly.' Bluetooth, USB-C rechargeable. Value is an estimate: Guitar Center used Mustang Micro units list $75-$100, Sweetwater Gear Exchange $60; conservative $80 typical used value. Retail $99.99.",
+   "url": "https://www.facebook.com/marketplace/item/1895007168615459",
+   "found": "2026-11-30"
+  },
+  {
+   "title": "Acer 24-inch monitor",
+   "source": "Facebook Marketplace",
+   "location": "Tracy, CA",
+   "category": "Computers",
+   "ask": 20,
+   "value": 40,
+   "pct": 50,
+   "notes": "Used - Good; seller: 'In working condition.' Model not specified. Value is an estimate: used 24-inch 1080p monitors sell ~$40-$60 on eBay (Acer KB242Y refurb $60-$68); conservative $40 floor for an unspecified model.",
+   "url": "https://www.facebook.com/marketplace/item/1001264296388264",
+   "found": "2026-11-30"
+  },
+  {
+   "title": "Samsung B2230HD 22-inch monitor/TV",
+   "source": "Facebook Marketplace",
+   "location": "Tracy, CA",
+   "category": "Computers",
+   "ask": 20,
+   "value": 40,
+   "pct": 50,
+   "notes": "Used - Good; seller: 'Works just fine, just don't use it.' 21.5-inch 1080p SyncMaster with built-in TV tuner. Value is an estimate: eBay B2230HD bundle asking $74.99; conservative $40 floor for the unit alone.",
+   "url": "https://www.facebook.com/marketplace/item/2890443304683619",
+   "found": "2026-11-30"
   }
  ]
 }
