@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-03 5:36 PM PT",
+ "updated": "2026-12-04 10:52 AM PT",
  "deals": [
-  {
-   "title": "Makita corded reciprocating saw",
-   "source": "Craigslist",
-   "location": "Modesto, CA",
-   "category": "Tools",
-   "ask": 20,
-   "value": 50,
-   "pct": 40,
-   "notes": "Seller: 'in good condition\u2026 Works great.' No case; one blade included. Value is an estimate from eBay comps for comparable Makita corded reciprocating saws.",
-   "url": "https://www.craigslist.org/view/d/modesto-makita-corded-reciprocating-saw/acjBJENpoPaqEiSBujMRHR",
-   "found": "2026-11-27"
-  },
   {
    "title": "Paslode cordless framing nailer",
    "source": "Facebook Marketplace",
@@ -90,10 +78,10 @@
    "source": "Facebook Marketplace",
    "location": "Los Gatos, CA",
    "category": "Music",
-   "ask": 40,
+   "ask": 35,
    "value": 80,
-   "pct": 50,
-   "notes": "Used - Like New; seller: 'in like-new condition and works perfectly.' Bluetooth, USB-C rechargeable. Value is an estimate: Guitar Center used Mustang Micro units list $75-$100, Sweetwater Gear Exchange $60; conservative $80 typical used value. Retail $99.99.",
+   "pct": 44,
+   "notes": "Used - Like New; seller: 'in like-new condition and works perfectly.' Bluetooth, USB-C rechargeable. Value is an estimate: Guitar Center used Mustang Micro units list $75-$100, Sweetwater Gear Exchange $60; conservative $80 typical used value. Retail $99.99. Price dropped to $35 (was $40) as of Dec 4 check.",
    "url": "https://www.facebook.com/marketplace/item/1895007168615459",
    "found": "2026-11-30"
   },
@@ -276,6 +264,30 @@
    "notes": "Seller: 'Brand New Factory Sealed.' Value: active eBay Zelda-edition consoles $685\u2013$750, 45 sold at $709.99. HIGH BAIT RISK: $250 is far below market and box-only listings exist for this edition \u2014 verify in person the console is inside, check seals/serial, meet at a police safe-exchange spot, never wire money.",
    "url": "https://www.craigslist.org/view/d/san-francisco-nintendo-switch-the/9KjcRYKJicVNJ5aFFes9Xe",
    "found": "2026-12-03"
+  },
+  {
+   "title": "Makita corded reciprocating saw",
+   "source": "Craigslist",
+   "location": "Modesto, CA",
+   "category": "Tools",
+   "ask": 20,
+   "value": 50,
+   "pct": 40,
+   "notes": "Repost of the earlier dashboard saw (old post deleted by author). Seller: 'in good condition\u2026 Works great. $20 FIRM.' No case; one blade included. Value is an estimate from eBay comps for comparable Makita corded reciprocating saws.",
+   "url": "https://www.craigslist.org/view/d/modesto-makita-corded-reciprocating-saw/278ezLeiw8LUMTRcS89J7i",
+   "found": "2026-12-04"
+  },
+  {
+   "title": "Craftsman circular saw",
+   "source": "Facebook Marketplace",
+   "location": "Salida, CA",
+   "category": "Tools",
+   "ask": 20,
+   "value": 40,
+   "pct": 50,
+   "notes": "Seller: 'Works good\u2026 no problem. Can test before purchase.' Used - Like New. Model not specified. Value is an estimate: used Craftsman corded 7-1/4-inch circular saws typically sell ~$40-$50 on eBay; conservative $40 floor.",
+   "url": "https://www.facebook.com/marketplace/item/2018740435726809",
+   "found": "2026-12-04"
   }
  ]
 }
