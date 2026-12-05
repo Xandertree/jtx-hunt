@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 05:16 PM PT",
+  "updated": "2026-12-05 11:00 AM PT",
   "deals": [
     {
       "title": "Paslode cordless framing nailer",
@@ -276,6 +276,54 @@
       "notes": "Seller: 'Works good\u2026 no problem. Can test before purchase.' Used - Like New. Model not specified. Value is an estimate: used Craftsman corded 7-1/4-inch circular saws typically sell ~$40-$50 on eBay; conservative $40 floor.",
       "url": "https://www.facebook.com/marketplace/item/2018740435726809",
       "found": "2026-12-04"
+    },
+    {
+      "title": "LG 32-inch 1080p 165Hz gaming monitor (UltraGear, with monitor arm)",
+      "source": "Facebook Marketplace",
+      "location": "Tracy, CA",
+      "category": "Computers",
+      "ask": 75,
+      "value": 150,
+      "pct": 50,
+      "notes": "Seller: 'works perfectly fine'; includes power cable and a monitor arm (no original stand). Value is an estimate: LG 32-inch 165Hz UltraGear monitors list/sell ~$150 used on eBay (32GN650 comp $150; FHD 32GN50R retail $250, refurb reference $269).",
+      "url": "https://www.facebook.com/marketplace/item/1632926724988312",
+      "found": "2026-12-05"
+    },
+    {
+      "title": "Crate V33 tube guitar amp",
+      "source": "Facebook Marketplace",
+      "location": "Turlock, CA",
+      "category": "Music",
+      "ask": 100,
+      "value": 200,
+      "pct": 50,
+      "notes": "Seller: both channels and reverb work; has effects loop and footswitch input. Listing text also says '$200 obo' but the listing price field is $100. Value is an estimate: Guitar Center used Crate V33 2x12 combo lists $199.99 (head version $269.99); typical used range $200-$250.",
+      "url": "https://www.facebook.com/marketplace/item/1120153987118854",
+      "found": "2026-12-05"
+    },
+    {
+      "title": "Sears 3 HP table saw",
+      "source": "Facebook Marketplace",
+      "location": "Escalon, CA",
+      "category": "Tools",
+      "ask": 25,
+      "value": 100,
+      "pct": 25,
+      "notes": "Seller: 'Nice working table saw. 3 horse power. Nice old sears.' Value is an estimate: working used Craftsman/Sears 10-inch table saws typically sell ~$100-$250 (Sears price guide: working average wear $150-$250 for the 113 series; local/CL sales commonly $50-$100) - conservative $100 used here.",
+      "url": "https://www.facebook.com/marketplace/item/3259057894293616",
+      "found": "2026-12-05"
+    },
+    {
+      "title": "Makita 7.2V/9V power tool lot (drill, flashlight, chargers, batteries)",
+      "source": "Craigslist",
+      "location": "Oakdale, CA",
+      "category": "Tools",
+      "ask": 20,
+      "value": 50,
+      "pct": 40,
+      "notes": "Seller description (opened): 'tested, works'; includes two unused 7.2V batteries, drill and flashlight, chargers. Posted Sep 12, updated Dec 5, 2026. Value is an estimate: vintage Makita 7.2/9.6V drill/flashlight kits sell ~$25-$40 each on eBay; lot conservatively $50.",
+      "url": "https://www.craigslist.org/view/d/oakdale-makita-72-and-9v-power-tools/bwthCQn2ES24YoY5YV2WCM",
+      "found": "2026-12-05"
     }
   ]
 }
