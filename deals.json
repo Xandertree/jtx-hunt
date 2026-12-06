@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 11:00 AM PT",
+  "updated": "2026-12-06 10:41 AM PT",
   "deals": [
     {
       "title": "Paslode cordless framing nailer",
@@ -78,10 +78,10 @@
       "source": "Facebook Marketplace",
       "location": "Los Gatos, CA",
       "category": "Music",
-      "ask": 35,
+      "ask": 30,
       "value": 80,
-      "pct": 44,
-      "notes": "Used - Like New; seller: 'in like-new condition and works perfectly.' Bluetooth, USB-C rechargeable. Value is an estimate: Guitar Center used Mustang Micro units list $75-$100, Sweetwater Gear Exchange $60; conservative $80 typical used value. Retail $99.99. Price dropped to $35 (was $40) as of Dec 4 check.",
+      "pct": 38,
+      "notes": "Used - Like New; seller: 'in like-new condition and works perfectly.' Bluetooth, USB-C rechargeable. Value is an estimate: Guitar Center used Mustang Micro units list $75-$100, Sweetwater Gear Exchange $60; conservative $80 typical used value. Retail $99.99. Price dropped to $35 (was $40) as of Dec 4 check. Price dropped to $30 (was $35) as of Dec 5 PM check.",
       "url": "https://www.facebook.com/marketplace/item/1895007168615459",
       "found": "2026-11-30"
     },
@@ -324,6 +324,30 @@
       "notes": "Seller description (opened): 'tested, works'; includes two unused 7.2V batteries, drill and flashlight, chargers. Posted Sep 12, updated Dec 5, 2026. Value is an estimate: vintage Makita 7.2/9.6V drill/flashlight kits sell ~$25-$40 each on eBay; lot conservatively $50.",
       "url": "https://www.craigslist.org/view/d/oakdale-makita-72-and-9v-power-tools/bwthCQn2ES24YoY5YV2WCM",
       "found": "2026-12-05"
+    },
+    {
+      "title": "Peavey Vypyr 50W combo amp",
+      "source": "Facebook Marketplace",
+      "location": "Riverbank, CA",
+      "category": "Music",
+      "ask": 50,
+      "value": 100,
+      "pct": 50,
+      "notes": "Seller: 'Works flawlessly and sounds excellent.' Used - Like New. Value is an estimate: early Peavey Vypyr modeling combos typically sell ~$100-$150 used (VIP 2 40W range $100-$200); conservative $100 floor for the unspecified exact model.",
+      "url": "https://www.facebook.com/marketplace/item/1222900043395218",
+      "found": "2026-12-06"
+    },
+    {
+      "title": "Akai Professional LPD8 MIDI pad controller",
+      "source": "Facebook Marketplace",
+      "location": "Patterson, CA",
+      "category": "Music",
+      "ask": 20,
+      "value": 40,
+      "pct": 50,
+      "notes": "New, opened packaging only, all original components included. Value is an estimate: retail $59, eBay used LPD8 asking $45, Equipboard used-like-new $53; conservative $40 resale floor.",
+      "url": "https://www.facebook.com/marketplace/item/1554710763157717",
+      "found": "2026-12-06"
     }
   ]
 }
