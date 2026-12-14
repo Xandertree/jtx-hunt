@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 05:07 PM PT",
+  "updated": "2026-12-13 05:07 PM PT",
   "deals": [
     {
       "title": "Paslode cordless framing nailer",
@@ -122,30 +122,6 @@
       "found": "2026-12-01"
     },
     {
-      "title": "Xbox Series X with three games",
-      "source": "Craigslist",
-      "location": "Modesto, CA",
-      "category": "Electronics",
-      "ask": 100,
-      "value": 325,
-      "pct": 31,
-      "notes": "Seller: 'Works fine. three games' (condition listed new). CAUTION: no photos, terse ad, posted the same night as several other $100 Modesto electronics ads \u2014 possible bait; verify in person, test before paying, meet safely. Value: eBay sold example $305; typical used Series X sales $300-$350 \u2014 $325 used.",
-      "url": "https://www.craigslist.org/view/d/modesto-xbox-series/hVcixaZbez3tfuNVQHrFjb",
-      "found": "2026-12-03"
-    },
-    {
-      "title": "JBL PartyBox 310 portable speaker",
-      "source": "Craigslist",
-      "location": "Modesto, CA",
-      "category": "Electronics",
-      "ask": 100,
-      "value": 250,
-      "pct": 40,
-      "notes": "Seller: 'Almost new' (condition excellent). CAUTION: same Modesto $100-ad cluster as the Xbox listing \u2014 possible bait; verify it plays and charges in person before paying. Value is an estimate: new $419.95 at Best Buy, used Reverb listing $359.57 \u2014 conservative $250 used.",
-      "url": "https://www.craigslist.org/view/d/modesto-jbl-partybox-310/aPw2PrZVThYQ7shnaLynDB",
-      "found": "2026-12-03"
-    },
-    {
       "title": "Singular Sound BeatBuddy + Pigtronix Infinity looper (both)",
       "source": "Craigslist",
       "location": "Cloverdale / Healdsburg-Windsor, CA",
@@ -155,18 +131,6 @@
       "pct": 40,
       "notes": "Seller: 'very gently used but a little dusty, could probably stand to have pots/switches cleaned' \u2014 maintenance only, no fault stated; confirm both power on and pass signal. Value is an estimate: BeatBuddy used-excellent $175 (Equipboard), Pigtronix Infinity used $140-$230 (Guitar Center used SPL $139.99) \u2014 conservative combined $315.",
       "url": "https://www.craigslist.org/view/d/cloverdale-beatbuddy-and-infinity-looper/2p9dJB3cgZS3fce1DZ3MXx",
-      "found": "2026-12-03"
-    },
-    {
-      "title": "Apple iMac 21.5-inch (2017) with keyboard and mouse",
-      "source": "Craigslist",
-      "location": "Santa Clara, CA",
-      "category": "Computers",
-      "ask": 60,
-      "value": 140,
-      "pct": 43,
-      "notes": "Seller: 'works perfectly'; includes keyboard and mouse. Posted Nov 28, still live Dec 3. Exact specs not stated (base 2017 config assumed). Value is an estimate: eBay sold example $175, refurbished Fair units $139-$169 \u2014 conservative $140 floor.",
-      "url": "https://www.craigslist.org/view/d/santa-clara-imac-215-inch-2017-includes/quk4G7E4Z9xXUZ5bQzD2wk",
       "found": "2026-12-03"
     },
     {
@@ -222,48 +186,12 @@
       "source": "Craigslist",
       "location": "Santa Clara, CA",
       "category": "Electronics",
-      "ask": 75,
+      "ask": 60,
       "value": 150,
-      "pct": 50,
-      "notes": "Seller: 'Everything works \u2014 Bluetooth, noise cancelling, and wired USB-C audio all work fine.' Small ear-cushion tear (cosmetic); case + USB-C cable included. Value is an estimate: active eBay used BINs $150\u2013$170, open-box $149.95; conservative $150 complete. Borderline \u2014 test ANC and battery.",
+      "pct": 40,
+      "notes": "Price dropped to $60 (was $75) as of Dec 12 re-check. Seller: 'Working great' \u2014 Bluetooth, noise cancelling, and wired USB-C audio all work fine. Small ear-cushion tear (cosmetic, photographed); case + cables included. Explicit local pickup in Santa Clara, cash only, no shipping. Enhanced scrutiny Dec 12: original photos viewed (5, incl. tear close-up), specific model/accessories, plausible price explanation (tear + slow sale), local pickup offered, no red flags found in text/photos. Value is an estimate: active eBay used BINs $150\u2013$170; conservative $150.",
       "url": "https://www.craigslist.org/view/d/santa-clara-bowers-wilkins-px7-s2/mRKsUB7Vx7HFgAj57NJcwh",
       "found": "2026-12-03"
-    },
-    {
-      "title": "Apple iMac 21.5-inch 4K (2017, i5 3.4GHz, Radeon Pro 560)",
-      "source": "Craigslist",
-      "location": "San Jose, CA",
-      "category": "Computers",
-      "ask": 60,
-      "value": 180,
-      "pct": 33,
-      "notes": "Top 2017 21.5-inch config: 8GB RAM, 1TB Fusion, Logitech keyboard/mouse included; factory reset, macOS Ventura. Seller: 'Very good cosmetic and electronic condition... ready to use.' Value is an estimate: active eBay shipped units $170\u2013$200; conservative $180. Verify Fusion drive health in person.",
-      "url": "https://www.craigslist.org/view/d/san-jose-apple-imac-tb-fusion-drive/epTUn2utG1sv1bAptt3ESw",
-      "found": "2026-12-03"
-    },
-    {
-      "title": "Nintendo Switch 2 \u2014 Zelda 40th Anniversary Edition (sealed)",
-      "source": "Craigslist",
-      "location": "San Francisco, CA",
-      "category": "Electronics",
-      "ask": 250,
-      "value": 700,
-      "pct": 36,
-      "notes": "Seller: 'Brand New Factory Sealed.' Value: active eBay Zelda-edition consoles $685\u2013$750, 45 sold at $709.99. HIGH BAIT RISK: $250 is far below market and box-only listings exist for this edition \u2014 verify in person the console is inside, check seals/serial, meet at a police safe-exchange spot, never wire money.",
-      "url": "https://www.craigslist.org/view/d/san-francisco-nintendo-switch-the/9KjcRYKJicVNJ5aFFes9Xe",
-      "found": "2026-12-03"
-    },
-    {
-      "title": "Makita corded reciprocating saw",
-      "source": "Craigslist",
-      "location": "Modesto, CA",
-      "category": "Tools",
-      "ask": 20,
-      "value": 50,
-      "pct": 40,
-      "notes": "Repost of the earlier dashboard saw (old post deleted by author). Seller: 'in good condition\u2026 Works great. $20 FIRM.' No case; one blade included. Value is an estimate from eBay comps for comparable Makita corded reciprocating saws.",
-      "url": "https://www.craigslist.org/view/d/modesto-makita-corded-reciprocating-saw/278ezLeiw8LUMTRcS89J7i",
-      "found": "2026-12-04"
     },
     {
       "title": "Craftsman circular saw",
@@ -408,6 +336,54 @@
       "notes": "Used - Good, minor cosmetic wear; seller: 'Working condition has been verified.' Includes attached cables and stand, built-in speakers/webcam, MagSafe cable. Value is an estimate: Flipify used tracker (Dec 10, 2026, 37 listings) puts typical used Thunderbolt Display at $150 ($120-$200 range); eBay A1407 listings $255-$297 asking. Same $150 basis as the Nov 27 Tracy qualifier.",
       "url": "https://www.facebook.com/marketplace/item/1673542587558178",
       "found": "2026-12-11"
+    },
+    {
+      "title": "DeWalt 12-inch miter saw",
+      "source": "Facebook Marketplace",
+      "location": "San Jose, CA",
+      "category": "Tools",
+      "ask": 85,
+      "value": 180,
+      "pct": 47,
+      "notes": "Seller: '12 inch, electric. Works great. Pick up near downtown San Jose. No shipping.' Value is an estimate: DeWalt 12-inch miter saws typically $180\u2013$250 used/sold on eBay; conservative $180 floor.",
+      "url": "https://www.facebook.com/marketplace/item/2623612774818760",
+      "found": "2026-12-12"
+    },
+    {
+      "title": "OE Harley-Davidson 2-up seat (2014\u20132023 Street Glide)",
+      "source": "Facebook Marketplace",
+      "location": "Livermore, CA",
+      "category": "Powersports / Harley",
+      "ask": 60,
+      "value": 150,
+      "pct": 40,
+      "notes": "Factory one-piece 2-up seat, take-off from a 2021 Street Glide; seller replaced it with a Saddlemen for longer rides. Seat only, no backrest. No fault stated. Value is an estimate: OE Street Glide 2-up take-off seats $150\u2013$250 used on eBay; conservative $150 floor.",
+      "url": "https://www.facebook.com/marketplace/item/1937310134177611",
+      "found": "2026-12-12"
+    },
+    {
+      "title": "Epiphone Les Paul Special II Electric Guitar \u2013 Vintage Sunburst, with Gig Bag",
+      "source": "Facebook Marketplace",
+      "location": "San Carlos, CA",
+      "category": "Music",
+      "ask": 50,
+      "value": 120,
+      "pct": 42,
+      "notes": "Used - Good; seller: 'in good playing condition' \u2014 includes gig bag, local pickup, happy to let you plug in and play before buying. Value is an estimate: pre-owned Special II listings $120\u2013$160 (Chicago Music Exchange $120, Guitar Center $159.99, eBay $130\u2013$155); conservative $120 floor.",
+      "url": "https://www.facebook.com/marketplace/item/1468684395332789",
+      "found": "2026-12-13"
+    },
+    {
+      "title": "Line 6 AMPLIFi 75 Modeling Guitar Amp with Bluetooth",
+      "source": "Facebook Marketplace",
+      "location": "San Carlos, CA",
+      "category": "Music",
+      "ask": 50,
+      "value": 100,
+      "pct": 50,
+      "notes": "Used - Like New; seller: 'Works fine, power cable included' \u2014 Bluetooth streaming, app-controlled models/effects; local pickup, happy to demo on pickup. Value is an estimate: used AMPLIFi 75 from $99\u2013$100 (Equipboard/Reverb), Guitar Center used $124.99\u2013$149.99; conservative $100 floor.",
+      "url": "https://www.facebook.com/marketplace/item/1526235849399573",
+      "found": "2026-12-13"
     }
   ]
 }
